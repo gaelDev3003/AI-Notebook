@@ -28,7 +28,7 @@ Supabase와 OpenAI API, Next.js(App Router) 기반으로 동작하도록 구현�
 | **Backend**  | **Next.js API Routes**                                                     | `/api/chat`, `/api/overview`, `/api/sources` |
 | **Database** | **Supabase (PostgreSQL + RLS)**                                            | Notebook/소스/메시지 저장 및 접근 제어       |
 | **LLM API**  | **OpenAI GPT-4o-mini**                                                     | 스트리밍 챗 및 오버뷰 생성                   |
-| **Auth**     | **Supabase Auth (선택)**                                                   | 사용자별 데이터 접근 제어 가능               |
+| **Auth**     | **Supabase Auth**                                                   | 사용자별 데이터 접근 제어 가능               |
 
 ---
 
@@ -77,8 +77,6 @@ pnpm dev
 
 ## 향후 개발 방향
 
-- Notebook 단위 협업 및 공유 기능 강화
-- 소스 기반 RAG(Retrieval-Augmented Generation) 확장
 - 오버뷰/쇼노트 시각화 및 UI 개선
 - 사용자 계정별 데이터 관리 및 장기 기억 기능 연구
 
