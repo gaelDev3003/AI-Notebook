@@ -28,7 +28,7 @@ Supabase와 OpenAI API, Next.js(App Router) 기반으로 동작하도록 구현�
 | **Backend**  | **Next.js API Routes**                                                     | `/api/chat`, `/api/overview`, `/api/sources` |
 | **Database** | **Supabase (PostgreSQL + RLS)**                                            | Notebook/소스/메시지 저장 및 접근 제어       |
 | **LLM API**  | **OpenAI GPT-4o-mini**                                                     | 스트리밍 챗 및 오버뷰 생성                   |
-| **Auth**     | **Supabase Auth**                                                   | 사용자별 데이터 접근 제어 가능               |
+| **Auth**     | **Supabase Auth**                                                          | 사용자별 데이터 접근 제어 가능               |
 
 ---
 
@@ -39,7 +39,7 @@ Supabase와 OpenAI API, Next.js(App Router) 기반으로 동작하도록 구현�
 ```bash
 git clone https://github.com/[your-name]/ainotebook.git
 cd ainotebook
-pnpm install
+npm install
 ```
 
 ### 2. 환경 변수 설정
@@ -68,7 +68,7 @@ OVERVIEW_CACHE_MINUTES=1440
 ### 3. 개발 서버 실행
 
 ```bash
-pnpm dev
+npm run dev
 ```
 
 → `http://localhost:3000` 에서 확인 가능합니다.
